@@ -14,7 +14,7 @@ I have talk in a more lenghty maner of this subject in the research and inspirat
 
 Taking a time each day to collect data about my life is becoming a part of my routine. Even if I will probably not end up using this part of data collecting, the effort of collecting this data is rewarded by the valuable pattern that has emerge from it. 
 
-##Some examples : 
+### Some examples : 
 
 * I have started tracking my headach/ migraine and period. As the months went by I seen a clear link between them. However, during my collection I have added new category to look for : the intensity of it, the symptoms and why did I think I got the headach. The last one was interesting for me as now I can recognise the different headach pain (If I have not drank enough water, the pain will be different from if I was tired). 
 
