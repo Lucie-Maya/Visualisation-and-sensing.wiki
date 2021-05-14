@@ -12,3 +12,9 @@ Final project :
 
 * [D3.js and first design](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/Item-distribution-visual-design-1)
 
+* [design research](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/3D-design----week-8)
+
+* [Final design ](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/Final-design---Week-8)
+
+* [Log book](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/Learning-to-use-THREE---Log)
+
