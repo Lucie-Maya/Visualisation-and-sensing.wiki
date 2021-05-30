@@ -8,7 +8,9 @@ things to do :
 * Do the home page 
 * Research and inspiration 
 * first presentation and developping my ideas
+
 On the project :
+
 * need to find music
 * figure a way to create the object (see if the data is passing through the function) 
 * hover over object and give its information
