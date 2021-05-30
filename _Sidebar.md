@@ -1,3 +1,5 @@
+* [Home](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki)
+
 Research : 
 
 * [research and inspiration](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/Project-Idea---Research)
