@@ -12,10 +12,12 @@ I have talk in a more lenghty maner of this subject in the research and inspirat
 
 # Day to day 
 
-Taking a time each day to collect data about my life is becoming a part of my routine. Even if I will probably not end up using this part of data collecting, the effort of collecting this data is rewarded by the valuable pattern that has emerge from it. 
+Taking a time each day to collect data about my life is becoming a part of my routine. Even if I will probably not end up using this part of data collecting, the effort of collecting this data is rewarded by the valuable pattern that has emerge from it. You can take a look at the data [here](https://github.com/Lucie-Maya/Visualisation-and-sensing/blob/main/homework/Life%20data.csv)
 
 ### Some examples : 
 
 * I have started tracking my headach/ migraine and period. As the months went by I seen a clear link between them. However, during my collection I have added new category to look for : the intensity of it, the symptoms and why did I think I got the headach. The last one was interesting for me as now I can recognise the different headach pain (If I have not drank enough water, the pain will be different from if I was tired). 
 
 * Another less usefull division but very appreciated was the dream log. It take me more time to log my dream than any other category. However I clearly see the difference in my memory of the dream if I log it than if I don't. If I don't log my dream for a few days (which happen often), I can't remember them has vividly. 
+
+I am now at the 2.5 months mark of collecting daily data. I have not been consistently reporting the data. Eventhough it is a really cool things to have all those data I keep forgeting or not taking the time to put the data in the spreadsheet. If I want to continue this collection, I will to find an easier way to collect it.
