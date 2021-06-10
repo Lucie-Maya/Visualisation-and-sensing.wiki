@@ -1,3 +1,7 @@
-Why do I want to make this project ? 
+In the last few years, I had to move 5 times, which is for an international student not very unusual. With those move your definitions of a home change. It is not tied to the walls or the neighbourhood you are in but to the objects you choose to keep around you. Some items become so precious to you that you cannot even think about living without them. Others are here to collect dust until you choose to get rid of it. 
 
-Inspiration 
+
+With the rise of Marie Kondo way of organizing interiors, those relationships have become an interest for a lot of people. In this project, I wanted to explore it in a fun and colourful way. 
+
+
+I was also inspired by the ‘rituel d’anniverssaire’ of Sophie Calle where she stores the gift she got for her birthday. I like this very detached and methodical way of thinking objects. It is also quite an emotional project; those objects represent the different presents other thought to give her. When she stores then and categorize them, she also stores the intentions attached to them.
