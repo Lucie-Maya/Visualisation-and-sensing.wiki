@@ -6,4 +6,4 @@ Here was my result before modifying my design idea : [D3.js design ](https://cci
 
 ### Limits of D3
 
-The D3 graphics like the emotion that I wanted to create with the project. 
+The library is a bit confusing to use but can do a lot of cool things. However, I still did not use it at the end. After the critics, I chose to do the project in 3D as it would translate the emotions of being surrounded by objects more truthfully.
