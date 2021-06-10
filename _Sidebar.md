@@ -6,7 +6,7 @@ Research :
 
 * [collecting data](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/Collecting-data)
 
-Project developpment : 
+Project development: 
 
 * [developping my ideas](https://github.com/Lucie-Maya/Visualisation-and-sensing/wiki/First-step-in-finding-a-project)
 
